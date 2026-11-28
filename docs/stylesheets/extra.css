@@ -1,0 +1,13 @@
+/* plain: без значка */
+.md-typeset .plain > :is(.admonition-title,summary) { padding-left: .8rem; }
+.md-typeset .plain > :is(.admonition-title,summary)::before { display: none; }
+
+/* one/two/three: как plain, но с цифрой */
+.md-typeset :is(.one,.two,.three) > :is(.admonition-title,summary) { padding-left: 2rem; }
+.md-typeset :is(.one,.two,.three) > :is(.admonition-title,summary)::before {
+  mask-image: none; -webkit-mask-image: none;
+  background: none; color: #448aff; font-weight: 700; text-align: center;
+}
+.md-typeset .one > :is(.admonition-title,summary)::before { content: "1"; }
+.md-typeset .two > :is(.admonition-title,summary)::before { content: "2"; }
+.md-typeset .three > :is(.admonition-title,summary)::before { content: "3"; }

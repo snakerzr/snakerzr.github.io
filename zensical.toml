@@ -1,0 +1,88 @@
+[project]
+site_name = "Alexander Evdokimov"
+site_url = "https://snakerzr.github.io/"
+site_description = "AI Engineer (Agentic Systems / RAG / Evaluation)"
+site_author = "Alexander Evdokimov"
+copyright = "Alexander Evdokimov"
+repo_url = "https://github.com/snakerzr/snakerzr.github.io"
+repo_name = "snakerzr/snakerzr.github.io"
+edit_uri = ""
+docs_dir = "docs"
+site_dir = "site"
+extra_css = [
+  "stylesheets/extra.css",
+]
+exclude_docs = """
+projects/_template.md
+"""
+
+nav = [
+  { "Home" = "index.md" },
+  { "Projects" = [
+    { "Weaver" = "projects/weaver.md" },
+    { "VTM Loremaster" = "projects/vtm-loremaster.md" },
+    { "Hard SDD" = "projects/hard-sdd.md" },
+    { "Clear Head Bot" = "projects/clear-head-bot.md" },
+    { "Channel Sense" = "projects/channel-sense.md" },
+  ]},
+]
+
+[project.theme]
+language = "en"
+features = [
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.expand",
+  "navigation.footer",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "content.code.copy",
+  "toc.follow",
+]
+
+[project.theme.icon]
+logo = "lucide/user"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/snakerzr"
+name = "GitHub"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://linkedin.com/in/alexander-evdokimov-ai"
+name = "LinkedIn"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/telegram"
+link = "https://t.me/snakerzr"
+name = "Telegram"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]

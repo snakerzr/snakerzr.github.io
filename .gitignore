@@ -1,0 +1,7 @@
+site/
+.cache/
+.venv/
+__pycache__/
+*.pyc
+archive/
+backups/
